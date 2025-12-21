@@ -1,4 +1,11 @@
-27275763253813904
+27284591271222111
+1N5819
+1N5819
+
+
+0
+2
+2
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -2813,6 +2820,13 @@ speaker CUI
 0
 2
 2
+CP2102N
+CP2102N
+
+
+0
+29
+29
 CP2102N-A02-GQFN28
 QFN28_5X5_SIL
 
@@ -99252,6 +99266,13 @@ rotary encoder illuminated switch vertical
 0
 9
 8
+S8050_transistor
+S8050_transistor
+
+
+0
+3
+3
 Sensor
 ASAIR_AM2302_P2.54mm_Lead2.75mm_TabDown
 Temperature and humidity module, http://akizukidenshi.com/download/ds/aosong/AM2302.pdf
@@ -108387,6 +108408,20 @@ bh1750fvi-tr
 0
 7
 7
+dd
+dd
+
+
+0
+2
+2
+dio
+dio
+
+
+0
+2
+2
 micro5.9mmusb
 MICRO-USB-SMD_5P-P0.65-H-F_MICRO5.9MMUSB
 
